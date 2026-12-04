@@ -1,0 +1,287 @@
+- cve_id: CVE-2025-55156
+  advisory: https://github.com/advisories/GHSA-pwh4-6r3m-j2rf
+  published: '2025-08-12'
+  repo: https://github.com/pyload/pyload
+  language: python
+  cwe:
+  - CWE-89
+  fix_commit: 134edcdf6e2a10c393743c254da3d9d90b74258f
+  parent_commit: a123accec0618798db77f9f5bc66838b741d9f58
+  ground_truth:
+    file: src/pyload/core/database/file_database.py
+    hunks:
+    - start: 269
+      end: 274
+  summary: PyLoad vulnerable to SQL Injection via API /json/add_package in add_links parameter
+- cve_id: CVE-2026-26198
+  advisory: https://github.com/advisories/GHSA-xxh2-68g9-8jqr
+  published: '2026-02-23'
+  repo: https://github.com/collerek/ormar
+  language: python
+  cwe:
+  - CWE-89
+  fix_commit: a03bae14fe01358d3eaf7e319fcd5db2e4956b16
+  parent_commit: ef95d3214daf9ccfd5591ae51d8b2fbe4b66c633
+  ground_truth:
+    file: ormar/queryset/queryset.py
+    hunks:
+    - start: 707
+      end: 709
+  summary: ormar is vulnerable to SQL Injection through aggregate functions min() and max()
+- cve_id: CVE-2026-21892
+  advisory: https://github.com/advisories/GHSA-f2mf-q878-gh58
+  published: '2026-01-06'
+  repo: https://github.com/Parsl/parsl
+  language: python
+  cwe:
+  - CWE-89
+  fix_commit: 013a928461e70f38a33258bd525a351ed828e974
+  parent_commit: 2c37ae3e75137095302dac5f9cd3ca956cb51a47
+  ground_truth:
+    file: parsl/monitoring/visualization/views.py
+    hunks:
+    - start: 146
+      end: 149
+    - start: 169
+      end: 173
+  summary: Parsl Monitoring Visualization Vulnerable to SQL Injection
+- cve_id: CVE-2026-25130
+  advisory: https://github.com/advisories/GHSA-jfpc-wj3m-qw2m
+  published: '2026-01-30'
+  repo: https://github.com/aliasrobotics/cai
+  language: python
+  cwe:
+  - CWE-78
+  fix_commit: e22a1220f764e2d7cf9da6d6144926f53ca01cde
+  parent_commit: e38ac2b031dc87ee2b608ee43a59ac9d913fdd74
+  ground_truth:
+    file: src/cai/tools/reconnaissance/filesystem.py
+    hunks:
+    - start: 8
+      end: 8
+    - start: 64
+      end: 64
+  summary: CAI find_file Agent Tool has Command Injection Vulnerability Through Argument Injection
+- cve_id: CVE-2026-102991
+  advisory: https://github.com/advisories/GHSA-5639-2j2p-m4mx
+  published: '2026-10-05'
+  repo: https://github.com/sqlalchemy/mako
+  language: python
+  cwe:
+  - CWE-22
+  fix_commit: 000ed85e4e48771eff460bf4fc721fb43de80e08
+  parent_commit: 411b4ac6cf054e61a8fb44c236990fda1e41ade4
+  ground_truth:
+    file: mako/template.py
+    hunks:
+    - start: 268
+      end: 269
+  summary: 'Mako: Path traversal via drive-letter URI on Windows in TemplateLookup'
+- cve_id: CVE-2026-54591
+  advisory: https://github.com/advisories/GHSA-2wxc-x7rj-hg8f
+  published: '2026-08-26'
+  repo: https://github.com/ronf/asyncssh
+  language: python
+  cwe:
+  - CWE-22
+  fix_commit: d730803b8e4e94c20c7580d90f94d1e05f9f58de
+  parent_commit: 3d515ba9ba0cd9990d248bdf62bcf05d51261a88
+  ground_truth:
+    file: asyncssh/scp.py
+    hunks:
+    - start: 139
+      end: 139
+  summary: asyncssh has SCP Path Traversal to Arbitrary File Write
+- cve_id: CVE-2026-1839
+  advisory: https://github.com/advisories/GHSA-69w3-r845-3855
+  published: '2026-04-07'
+  repo: https://github.com/huggingface/transformers
+  language: python
+  cwe:
+  - CWE-502
+  fix_commit: 03c8082ba4594c9b8d6fe190ca9bed0e5f8ca396
+  parent_commit: 2aa7b652811b3a2fe92bd586a2bbd4f9cde19a57
+  ground_truth:
+    file: src/transformers/trainer.py
+    hunks:
+    - start: 3059
+      end: 3060
+  summary: HuggingFace Transformers allows for arbitrary code execution in the `Trainer` class
+- cve_id: CVE-2026-107394
+  advisory: https://github.com/advisories/GHSA-2v95-h47v-g4x9
+  published: '2026-10-08'
+  repo: https://github.com/indico/indico
+  language: python
+  cwe:
+  - CWE-918
+  fix_commit: 44540e70ab4e20a12f14ddba5218a33749a86736
+  parent_commit: d7a07ccc7001915f049479f8ab51fd86baae8f82
+  ground_truth:
+    file: indico/util/network.py
+    hunks:
+    - start: 24
+      end: 24
+  summary: 'Indico: Incomplete Server-Side Request Forgery (SSRF) check'
+- cve_id: CVE-2026-59894
+  advisory: https://github.com/advisories/GHSA-3496-9g83-7v6x
+  published: '2026-08-17'
+  repo: https://github.com/andialbrecht/sqlparse
+  language: python
+  cwe:
+  - CWE-94
+  fix_commit: 53ff44b53e27cff78259acc1af015506fea60f63
+  parent_commit: e7d95d494cebc66fd220198ea2eb2cf94a8bb5fe
+  ground_truth:
+    file: sqlparse/filters/output.py
+    hunks:
+    - start: 65
+      end: 68
+    - start: 114
+      end: 117
+  summary: 'sqlparse: Generated Python and PHP snippets allow SQL string breakout through unescaped backslashes'
+- cve_id: CVE-2026-54386
+  advisory: https://github.com/advisories/GHSA-8m59-7xv8-735h
+  published: '2026-06-18'
+  repo: https://github.com/marimo-team/marimo
+  language: python
+  cwe:
+  - CWE-79
+  fix_commit: fdd55c8cf6260ae23bb411dc9d9269def5cf75d6
+  parent_commit: dc35cdfecf4f9b918d9c40faa92e2ad0d71501c4
+  ground_truth:
+    file: marimo/_server/api/endpoints/assets.py
+    hunks:
+    - start: 38
+      end: 38
+    - start: 451
+      end: 458
+  summary: marimo contains a reflected cross-site scripting vulnerability in the notebook page
+- cve_id: CVE-2025-6985
+  advisory: https://github.com/advisories/GHSA-m42m-m8cr-8m58
+  published: '2025-10-06'
+  repo: https://github.com/langchain-ai/langchain
+  language: python
+  cwe:
+  - CWE-611
+  fix_commit: 43eef435505a1c907227b724c0c760ad5fc01790
+  parent_commit: 815d11ed6a54b63a4c9bbed4dcf520febcfc5cca
+  ground_truth:
+    file: libs/text-splitters/langchain_text_splitters/html.py
+    hunks:
+    - start: 312
+      end: 312
+    - start: 321
+      end: 335
+    - start: 460
+      end: 465
+  summary: LangChain Text Splitters is vulnerable to XML External Entity (XXE) attacks due to unsafe XSLT
+    parsing
+- cve_id: CVE-2026-27794
+  advisory: https://github.com/advisories/GHSA-mhr3-j7m5-c7c9
+  published: '2026-02-25'
+  repo: https://github.com/langchain-ai/langgraph
+  language: python
+  cwe:
+  - CWE-502
+  fix_commit: f91d79d0c86932ded6e3b9f195d5a0bbd5aef99c
+  parent_commit: cb2faa7dda0f2ea49d2729361e1802fb233feaa5
+  ground_truth:
+    file: libs/checkpoint/langgraph/cache/base/__init__.py
+    hunks:
+    - start: 18
+      end: 19
+  summary: 'LangGraph: BaseCache Deserialization of Untrusted Data may lead to Remote Code Execution '
+- cve_id: CVE-2026-50289
+  advisory: https://github.com/advisories/GHSA-5xpp-75jx-m839
+  published: '2026-07-15'
+  repo: https://github.com/sebhildebrandt/systeminformation
+  language: javascript
+  cwe:
+  - CWE-78
+  fix_commit: bbfddde48672d0ee124fefdb3cb4442fd9dd4f03
+  parent_commit: da1cbf5eb09907cf5c3431f4c9ea441b7a227617
+  ground_truth:
+    file: lib/network.js
+    hunks:
+    - start: 551
+      end: 553
+  summary: 'systeminformation: OS command injection in networkInterfaces() via interfaces(5) source-directive
+    path on Linux'
+- cve_id: CVE-2026-32763
+  advisory: https://github.com/advisories/GHSA-wmrf-hv6w-mr66
+  published: '2026-03-18'
+  repo: https://github.com/kysely-org/kysely
+  language: javascript
+  cwe:
+  - CWE-89
+  fix_commit: 0a602bff2f442f6c26d5e047ca8f8715179f6d24
+  parent_commit: 4f43c7d2280eabb586d1db4b4ae1361aa99eca3f
+  ground_truth:
+    file: src/query-compiler/default-query-compiler.ts
+    hunks:
+    - start: 1628
+      end: 1629
+  summary: SQL Injection via unsanitized JSON path keys when ignoring/silencing compilation errors or
+    using `Kysely<any>`.
+- cve_id: CVE-2026-54732
+  advisory: https://github.com/advisories/GHSA-gmxc-r82q-347r
+  published: '2026-08-27'
+  repo: https://github.com/elwerene/libreoffice-convert
+  language: javascript
+  cwe:
+  - CWE-22
+  fix_commit: b78f17df9b9183bd503fc4635fc8b3df6705047b
+  parent_commit: b358581adf6310b519841b275559b201bd4009f1
+  ground_truth:
+    file: index.js
+    hunks:
+    - start: 14
+      end: 15
+  summary: libreoffice-convert vulnerable to path traversal / arbitrary file write
+- cve_id: CVE-2026-115897
+  advisory: https://github.com/advisories/GHSA-m5mm-p8h7-m29v
+  published: '2026-10-23'
+  repo: https://github.com/yahoo/serialize-javascript
+  language: javascript
+  cwe:
+  - CWE-79
+  fix_commit: 2864b3c6260a3bfd52d2db3e70d1a079de108a61
+  parent_commit: 6a73fa1ddcbe4bbee8bfb12fc1ad8c086cb1334b
+  ground_truth:
+    file: index.js
+    hunks:
+    - start: 41
+      end: 42
+  summary: 'Serialize JavaScript: Cross-site scripting (XSS) via unescaped </script at the end of a serialized
+    function body'
+- cve_id: CVE-2026-82659
+  advisory: https://github.com/advisories/GHSA-p6gq-j5cr-w38f
+  published: '2026-06-18'
+  repo: https://github.com/nodemailer/nodemailer
+  language: javascript
+  cwe:
+  - CWE-73
+  fix_commit: a82e060d978f27e5f41369a9a9807b1e3dedc2e2
+  parent_commit: 4e58450eb490e5097a74b2b2cce35a8d9e21856e
+  ground_truth:
+    file: lib/mail-composer/index.js
+    hunks:
+    - start: 35
+      end: 36
+  summary: 'Nodemailer: Message-level raw option bypasses disableFileAccess/disableUrlAccess, enabling
+    arbitrary file read and full-response SSRF in the delivered message'
+- cve_id: CVE-2026-73231
+  advisory: https://github.com/advisories/GHSA-qxc2-j82w-r537
+  published: '2026-09-02'
+  repo: https://github.com/faker-js/faker
+  language: javascript
+  cwe:
+  - CWE-95
+  fix_commit: 54586208f904012f57c50b46cc1ad32bcbe4bfb7
+  parent_commit: 70994dbf77c9aea4edcf2dffbb46c777376a7814
+  ground_truth:
+    file: src/modules/helpers/eval.ts
+    hunks:
+    - start: 220
+      end: 221
+  summary: 'Faker: helpers.fake exploitable into arbritary code execution'

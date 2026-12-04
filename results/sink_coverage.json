@@ -1,0 +1,509 @@
+{
+ "tolerance_lines": 10,
+ "rows": [
+  {
+   "cve": "CVE-2025-55156",
+   "language": "python",
+   "treesitter": {
+    "30": {
+     "in_file": true,
+     "near_fix": true
+    },
+    "500": {
+     "in_file": true,
+     "near_fix": true
+    },
+    "records": 15,
+    "seconds": 0.0
+   },
+   "codeql": {
+    "30": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "records": 0,
+    "seconds": 0.0
+   }
+  },
+  {
+   "cve": "CVE-2026-26198",
+   "language": "python",
+   "treesitter": {
+    "30": {
+     "in_file": true,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": true,
+     "near_fix": false
+    },
+    "records": 8,
+    "seconds": 0.1
+   },
+   "codeql": {
+    "30": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "records": 0,
+    "seconds": 0.0
+   }
+  },
+  {
+   "cve": "CVE-2026-21892",
+   "language": "python",
+   "treesitter": {
+    "30": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "records": 0,
+    "seconds": 0.0
+   },
+   "codeql": {
+    "30": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "records": 0,
+    "seconds": 0.0
+   }
+  },
+  {
+   "cve": "CVE-2026-25130",
+   "language": "python",
+   "treesitter": {
+    "30": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "records": 23,
+    "seconds": 0.1
+   },
+   "codeql": {
+    "30": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "records": 0,
+    "seconds": 0.0
+   }
+  },
+  {
+   "cve": "CVE-2026-102991",
+   "language": "python",
+   "treesitter": {
+    "30": {
+     "in_file": true,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": true,
+     "near_fix": false
+    },
+    "records": 36,
+    "seconds": 0.1
+   },
+   "codeql": {
+    "30": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "records": 2,
+    "seconds": 10.0
+   }
+  },
+  {
+   "cve": "CVE-2026-54591",
+   "language": "python",
+   "treesitter": {
+    "30": {
+     "in_file": true,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": true,
+     "near_fix": false
+    },
+    "records": 44,
+    "seconds": 0.7
+   },
+   "codeql": {
+    "30": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "records": 0,
+    "seconds": 22.2
+   }
+  },
+  {
+   "cve": "CVE-2026-1839",
+   "language": "python",
+   "treesitter": {
+    "30": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "records": 100,
+    "seconds": 5.0
+   },
+   "codeql": {
+    "30": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "records": 0,
+    "seconds": 44.0
+   }
+  },
+  {
+   "cve": "CVE-2026-107394",
+   "language": "python",
+   "treesitter": {
+    "30": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "records": 45,
+    "seconds": 0.2
+   },
+   "codeql": {
+    "30": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "records": 0,
+    "seconds": 36.3
+   }
+  },
+  {
+   "cve": "CVE-2026-59894",
+   "language": "python",
+   "treesitter": {
+    "30": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "records": 5,
+    "seconds": 0.1
+   },
+   "codeql": {
+    "30": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "records": 0,
+    "seconds": 12.9
+   }
+  },
+  {
+   "cve": "CVE-2026-54386",
+   "language": "python",
+   "treesitter": {
+    "30": {
+     "in_file": true,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": true,
+     "near_fix": false
+    },
+    "records": 9,
+    "seconds": 0.1
+   },
+   "codeql": {
+    "30": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "records": 0,
+    "seconds": 14.2
+   }
+  },
+  {
+   "cve": "CVE-2025-6985",
+   "language": "python",
+   "treesitter": {
+    "30": {
+     "in_file": true,
+     "near_fix": true
+    },
+    "500": {
+     "in_file": true,
+     "near_fix": true
+    },
+    "records": 7,
+    "seconds": 0.0
+   },
+   "codeql": {
+    "30": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "records": 0,
+    "seconds": 13.0
+   }
+  },
+  {
+   "cve": "CVE-2026-27794",
+   "language": "python",
+   "treesitter": {
+    "30": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "records": 0,
+    "seconds": 0.0
+   },
+   "codeql": {
+    "30": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "records": 0,
+    "seconds": 11.5
+   }
+  },
+  {
+   "cve": "CVE-2026-50289",
+   "language": "javascript",
+   "treesitter": {
+    "30": {
+     "in_file": true,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": true,
+     "near_fix": true
+    },
+    "records": 100,
+    "seconds": 0.7
+   },
+   "codeql": {
+    "30": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "records": 3,
+    "seconds": 28.4
+   }
+  },
+  {
+   "cve": "CVE-2026-32763",
+   "language": "javascript",
+   "treesitter": {
+    "30": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "records": 0,
+    "seconds": 3.4
+   },
+   "codeql": {
+    "30": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "records": 0,
+    "seconds": 22.0
+   }
+  },
+  {
+   "cve": "CVE-2026-54732",
+   "language": "javascript",
+   "treesitter": {
+    "30": {
+     "in_file": true,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": true,
+     "near_fix": false
+    },
+    "records": 9,
+    "seconds": 0.0
+   },
+   "codeql": {
+    "30": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "records": 0,
+    "seconds": 21.4
+   }
+  },
+  {
+   "cve": "CVE-2026-115897",
+   "language": "javascript",
+   "treesitter": {
+    "30": {
+     "in_file": true,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": true,
+     "near_fix": false
+    },
+    "records": 1,
+    "seconds": 0.0
+   },
+   "codeql": {
+    "30": {
+     "in_file": true,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": true,
+     "near_fix": false
+    },
+    "records": 1,
+    "seconds": 21.3
+   }
+  },
+  {
+   "cve": "CVE-2026-82659",
+   "language": "javascript",
+   "treesitter": {
+    "30": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "records": 0,
+    "seconds": 0.0
+   },
+   "codeql": {
+    "30": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "records": 0,
+    "seconds": 21.4
+   }
+  },
+  {
+   "cve": "CVE-2026-73231",
+   "language": "javascript",
+   "treesitter": {
+    "30": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "records": 1,
+    "seconds": 0.0
+   },
+   "codeql": {
+    "30": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "500": {
+     "in_file": false,
+     "near_fix": false
+    },
+    "records": 0,
+    "seconds": 21.9
+   }
+  }
+ ]
+}

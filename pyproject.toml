@@ -1,0 +1,23 @@
+[project]
+name = "cpgmcp"
+version = "0.1.0"
+description = "Compact Tree-sitter code property graph MCP server (taint slice, callers, sinks)"
+requires-python = ">=3.11"
+dependencies = ["mcp>=1.2,<2", "tree-sitter>=0.23", "tree-sitter-python", "tree-sitter-javascript", "tiktoken", "pyyaml"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+cpgmcp = "cpgmcp.server:main"
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
