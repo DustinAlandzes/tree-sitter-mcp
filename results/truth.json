@@ -1,0 +1,88 @@
+{
+ "CVE-2025-55156": {
+  "functions": [
+   "update_link_info"
+  ]
+ },
+ "CVE-2026-26198": {
+  "functions": [
+   "_query_aggr_function"
+  ]
+ },
+ "CVE-2026-21892": {
+  "functions": [
+   "workflow_dag_details",
+   "workflow_resources"
+  ]
+ },
+ "CVE-2026-25130": {
+  "functions": [
+   "find_file"
+  ]
+ },
+ "CVE-2026-102991": {
+  "functions": [
+   "__init__"
+  ]
+ },
+ "CVE-2026-54591": {
+  "functions": [
+   "_parse_cd_args"
+  ]
+ },
+ "CVE-2026-1839": {
+  "functions": [
+   "_load_rng_state"
+  ]
+ },
+ "CVE-2026-107394": {
+  "functions": [
+   "is_private_url"
+  ]
+ },
+ "CVE-2026-59894": {
+  "functions": [
+   "_process"
+  ]
+ },
+ "CVE-2026-54386": {
+  "functions": [
+   "_inject_service_worker"
+  ]
+ },
+ "CVE-2025-6985": {
+  "functions": [
+   "__init__",
+   "convert_possible_tags_to_header"
+  ]
+ },
+ "CVE-2026-27794": {
+  "functions": []
+ },
+ "CVE-2026-50289": {
+  "functions": [
+   "checkLinuxDCHPInterfaces"
+  ]
+ },
+ "CVE-2026-32763": {
+  "functions": []
+ },
+ "CVE-2026-54732": {
+  "functions": [
+   "convertWithOptions"
+  ]
+ },
+ "CVE-2026-115897": {
+  "functions": []
+ },
+ "CVE-2026-82659": {
+  "functions": [
+   "compile"
+  ]
+ },
+ "CVE-2026-73231": {
+  "functions": [
+   "resolveProperty"
+  ]
+ }
+}

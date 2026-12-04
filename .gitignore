@@ -1,0 +1,9 @@
+corpus/
+results/*/
+results/candidates.json
+results/select.err
+.venv/
+__pycache__/
+.tools/
+.cpgmcp-cache/
+*.egg-info/

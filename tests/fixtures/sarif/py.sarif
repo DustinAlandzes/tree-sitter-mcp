@@ -1,0 +1,261 @@
+{
+ "version": "2.1.0",
+ "runs": [
+  {
+   "tool": {
+    "driver": {
+     "name": "CodeQL",
+     "rules": [
+      {
+       "id": "py/command-line-injection",
+       "properties": {
+        "tags": [
+         "external/cwe/cwe-078"
+        ],
+        "security-severity": "9.8"
+       }
+      },
+      {
+       "id": "py/sql-injection",
+       "properties": {
+        "tags": [
+         "external/cwe/cwe-089"
+        ],
+        "security-severity": "8.8"
+       }
+      },
+      {
+       "id": "py/path-injection",
+       "properties": {
+        "tags": [
+         "external/cwe/cwe-022"
+        ],
+        "security-severity": "7.5"
+       }
+      },
+      {
+       "id": "py/some-new-rule",
+       "properties": {
+        "tags": [
+         "external/cwe/cwe-918"
+        ],
+        "security-severity": "6.0"
+       }
+      },
+      {
+       "id": "py/unrelated-quality",
+       "properties": {
+        "tags": [
+         "maintainability"
+        ]
+       }
+      },
+      {
+       "id": "js/xss",
+       "properties": {
+        "tags": [
+         "external/cwe/cwe-079"
+        ]
+       }
+      }
+     ]
+    }
+   },
+   "results": [
+    {
+     "ruleId": "py/command-line-injection",
+     "message": {
+      "text": "x"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "app/views.py"
+        },
+        "region": {
+         "startLine": 39
+        }
+       }
+      }
+     ],
+     "codeFlows": [
+      {
+       "threadFlows": [
+        {
+         "locations": [
+          {
+           "location": {
+            "physicalLocation": {
+             "artifactLocation": {
+              "uri": "app/views.py"
+             },
+             "region": {
+              "startLine": 43
+             }
+            },
+            "message": {
+             "text": "n"
+            }
+           }
+          },
+          {
+           "location": {
+            "physicalLocation": {
+             "artifactLocation": {
+              "uri": "app/views.py"
+             },
+             "region": {
+              "startLine": 43
+             }
+            },
+            "message": {
+             "text": "n"
+            }
+           }
+          },
+          {
+           "location": {
+            "physicalLocation": {
+             "artifactLocation": {
+              "uri": "app/views.py"
+             },
+             "region": {
+              "startLine": 44
+             }
+            },
+            "message": {
+             "text": "n"
+            }
+           }
+          },
+          {
+           "location": {
+            "physicalLocation": {
+             "artifactLocation": {
+              "uri": "app/views.py"
+             },
+             "region": {
+              "startLine": 38
+             }
+            },
+            "message": {
+             "text": "n"
+            }
+           }
+          },
+          {
+           "location": {
+            "physicalLocation": {
+             "artifactLocation": {
+              "uri": "app/views.py"
+             },
+             "region": {
+              "startLine": 39
+             }
+            },
+            "message": {
+             "text": "n"
+            }
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "ruleId": "py/sql-injection",
+     "message": {
+      "text": "x"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "app/views.py"
+        },
+        "region": {
+         "startLine": 56
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "py/path-injection",
+     "message": {
+      "text": "x"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "app/views.py"
+        },
+        "region": {
+         "startLine": 20
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "py/some-new-rule",
+     "message": {
+      "text": "x"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "app/views.py"
+        },
+        "region": {
+         "startLine": 30
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "py/unrelated-quality",
+     "message": {
+      "text": "x"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "app/views.py"
+        },
+        "region": {
+         "startLine": 8
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "js/xss",
+     "message": {
+      "text": "x"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "web/app.js"
+        },
+        "region": {
+         "startLine": 9
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

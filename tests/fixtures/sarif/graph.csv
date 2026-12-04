@@ -1,0 +1,8 @@
+"def","app/views.py",37,"run_ping","run_ping"
+"call","app/views.py",45,"ping_view","run_ping"
+"call","app/views.py",52,"other_view","run_ping"
+"def","app/views.py",42,"ping_view","ping_view"
+"call","app/views.py",70,"<module>","ping_view"
+"call","app/views.py",71,"<module>","ping_view"
+"def","a.py",1,"dup","dup"
+"def","b.py",1,"dup","dup"
